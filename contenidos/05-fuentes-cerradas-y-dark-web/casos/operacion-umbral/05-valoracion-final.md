@@ -40,4 +40,4 @@ Debe poder explicarse qué cambiaría la conclusión si la cuenta A-04 resultara
 
 La entrega del ejercicio, si se solicita, seguirá el canal y las condiciones del curso. No se publica ningún dato ajeno al expediente ni se crea una actividad evaluable por iniciativa propia.
 
-**Al terminar:** [continuar el Tema 5: Encaje con el proyecto final y continuación](../../README.md#encaje-con-el-proyecto-final-y-continuación).
+**Al terminar:** [continuar con el cierre del Tema 5](../../README.md#continuación).

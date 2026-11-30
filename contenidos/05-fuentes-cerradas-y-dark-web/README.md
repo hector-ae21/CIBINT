@@ -8,12 +8,12 @@ Esta página contiene la explicación principal. Los cinco ejercicios de **Opera
 
 1. [Objeto de estudio y alcance](#objeto-de-estudio-y-alcance)
 2. [Surface web, deep web y dark web: diferencias](#surface-web-deep-web-y-dark-web-diferencias)
-3. [Acceso seguro, Tor y seguridad operacional](#acceso-seguro-y-búsqueda-de-credenciales-filtradas)
+3. [Acceso seguro y búsqueda de credenciales filtradas](#acceso-seguro-y-búsqueda-de-credenciales-filtradas)
 4. [Qué hay realmente en la dark web y en entornos cerrados](#qué-hay-realmente-en-la-dark-web-y-en-entornos-cerrados)
 5. [Monitorización y búsqueda de credenciales filtradas](#monitorización-y-búsqueda-de-credenciales-filtradas)
 6. [Riesgos legales, éticos y operacionales específicos](#riesgos-legales-éticos-y-operacionales-específicos)
 7. [Casos de referencia y criterio del analista](#casos-de-referencia-y-criterio-del-analista)
-8. [Encaje con el proyecto final y continuación](#encaje-con-el-proyecto-final-y-continuación)
+8. [Continuación](#continuación)
 
 ## Objeto de estudio y alcance
 
@@ -215,7 +215,9 @@ Con el tiempo, lo que diferencia a un buen analista en este bloque no es cuánto
 
 El [contraste documental de casos reales](casos/casos-reales.md) propone preguntas breves sobre estas dos lecturas públicas.
 
-**Práctica 5:** [Umbral · Valoración final y contraste de casos](casos/operacion-umbral/05-valoracion-final.md). Al terminar, regresa a [Encaje con el proyecto final y continuación](#encaje-con-el-proyecto-final-y-continuación).
+**Práctica 5:** [Umbral · Valoración final y contraste de casos](casos/operacion-umbral/05-valoracion-final.md). Al terminar, regresa a [Continuación](#continuación).
+
+## Continuación
 
 El [registro de práctica](casos/operacion-umbral/registro-practica.md) reúne el seguimiento completo de Operación Umbral. Tienes el vocabulario en [Definiciones](definiciones.md), el apoyo técnico en [Herramientas](herramientas.md) y los enlaces de consulta en [Recursos](recursos.md).
 

@@ -1,0 +1,47 @@
+@startuml
+title Herramientas y automatización en el ciclo de inteligencia
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+rectangle "1 · Planificación y dirección" as p #E9F6FB
+rectangle "2 · Obtención" as o #BFE3F3
+rectangle "3 · Procesamiento" as pr #E9F6FB
+rectangle "4 · Análisis" as an #FFF2E6
+rectangle "5 · Difusión" as d #EEF7E5
+rectangle "6 · Retroalimentación" as r #E9F6FB
+
+p -down-> o
+o -down-> pr
+pr -down-> an
+an -down-> d
+d -down-> r
+r -left-> p
+
+note right of pr
+  Automatización habitual:
+  normalizar, deduplicar,
+  neutralizar y correlacionar
+end note
+
+note right of an
+  Revisión humana obligatoria:
+  interpretar, valorar
+  y decidir
+end note
+
+@enduml

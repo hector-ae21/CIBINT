@@ -1,0 +1,39 @@
+@startuml
+title Revisar una coincidencia automática
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+start
+:Coincidencia automática;
+if (¿El valor está en una\nlista de contexto?) then (sí)
+  #FFF2E6:Revisar contexto\nantes de bloquear;
+  stop
+endif
+if (¿El indicador es antiguo\npara el corte?) then (sí)
+  #FFF2E6:Revisar vigencia\ncon la fuente;
+  stop
+endif
+if (¿La alerta está dentro\nde la ventana?) then (no)
+  :Coincidencia fuera de ventana:\nregistrar;
+  stop
+endif
+:Prioridad de revisión humana;
+#EEF7E5:Contraste con registros originales,\nequipo y responsable;
+stop
+
+@enduml

@@ -1,0 +1,16 @@
+9d89a40a8a6e0ee163f36e37d5a9b367  .gitattributes
+8b97e53ffc470610003922239a512727  .gitignore
+3b3c31ae144ca5adff73239d42d4e46e  01-herramientas-por-fase.md
+b36fcf02c495ee8e4f424757cc40ee47  02-normalizacion-y-deduplicacion.md
+e0f84b25fc19ff73dff00dd875532264  03-correlacion-y-falsos-positivos.md
+23cc8d6b1e2bd55101dea0d44123344c  04-automatizacion-y-registro.md
+e43bbba8aa2594de61ac0e97a47aee69  05-flujo-de-trabajo-propio.md
+e5fe2e51b71cd27a7685eee2ef1efb74  README.md
+5a5f8c32acbe2cdc228410a02a2fb34c  correlacionar.mjs
+c3825566e0560c4af3f21b06a7cbf5a2  datos/README.md
+265e31d72d97fb968b0ccc7d6d263663  datos/alertas-internas.csv
+c9647bf5798d8ba4a0687da0a513566c  datos/contexto-infraestructura.csv
+94ad5d67d23ad1492b4539c18db86580  datos/feed-comunitario.csv
+cbde1e30f5be3104c6ee01d5f47a5b05  datos/fuentes.csv
+01fe3cad7439faee5de350bd5f982185  datos/informe-sectorial.json
+69e09d5f7f7398ba489ed0c9536678b9  registro-practica.md

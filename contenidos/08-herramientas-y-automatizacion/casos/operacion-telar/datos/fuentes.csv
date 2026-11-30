@@ -1,0 +1,5 @@
+fuente_id,nombre,tipo,acceso,fecha_documento_utc,condiciones,limitacion
+TEL-F01,Feed comunitario Garbi,feed_comunitario,cuenta_gratuita_registrada,2026-11-26T06:00:00Z,TLP:CLEAR y cita de la fuente,Mezcla aportaciones propias con copias de otros informes; no explica como se observo cada valor
+TEL-F02,Informe sectorial CERT-Energia,informe_sectorial,suscripcion_del_sector,2026-11-25T16:00:00Z,TLP:AMBER dentro de Sauce y proveedores que necesiten conocerlo,Valores neutralizados y periodos de observacion propios del emisor
+TEL-F03,Alertas internas del SOC de Sauce,alertas_internas,resumen_interno_autorizado,2026-11-27T10:00:00Z,Uso interno para el encargo,Resumen exportado; no son registros originales ni incluyen el contenido de los correos
+TEL-F04,Contexto de infraestructura,lista_de_contexto,elaboracion_interna,2026-11-20T09:00:00Z,Uso interno,Lista breve revisada a mano; no es un inventario completo

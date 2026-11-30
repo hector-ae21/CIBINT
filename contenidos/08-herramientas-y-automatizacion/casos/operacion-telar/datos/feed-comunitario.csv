@@ -1,0 +1,10 @@
+registro_id,tipo,valor,primera_vez_utc,ultima_vez_utc,etiqueta,origen
+TEL-FC01,dominio,Factura-Sauce.EXAMPLE ,2026-11-24T07:00:00Z,2026-11-25T18:00:00Z,phishing_facturas,TEL-F02
+TEL-FC02,dominio,factura-sauce.example,2026-11-24T07:00:00Z,2026-11-25T18:00:00Z,phishing_facturas,TEL-F02
+TEL-FC03,ip,203.0.113.45,2026-11-24T08:00:00Z,2026-11-25T20:00:00Z,descarga_de_carga_util,propio
+TEL-FC04,ip, 203.0.113.45,2026-11-24T08:00:00Z,2026-11-25T20:00:00Z,descarga_de_carga_util,propio
+TEL-FC05,ip,198.51.100.10,2026-11-20T00:00:00Z,2026-11-26T05:00:00Z,alojamiento_de_senuelo,propio
+TEL-FC06,dominio,actualizaciones.proveedor-tecnico.example,2026-11-25T10:00:00Z,2026-11-25T10:00:00Z,sospechoso_sin_contexto,propio
+TEL-FC07,ip,192.0.2.80,2026-11-23T12:00:00Z,2026-11-24T20:00:00Z,servidor_de_control_declarado,propio
+TEL-FC08,ip,203.0.113.300,2026-11-25T00:00:00Z,2026-11-25T00:00:00Z,descarga_de_carga_util,propio
+TEL-FC09,dominio,soporte-sauce.example,2026-11-25T09:00:00Z,2026-11-26T03:00:00Z,phishing_facturas,propio

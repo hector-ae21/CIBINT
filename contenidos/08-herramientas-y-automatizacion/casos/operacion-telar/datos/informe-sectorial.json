@@ -1,0 +1,50 @@
+{
+  "fuente_id": "TEL-F02",
+  "titulo": "Campaña de facturas falsas contra empresas del sector energético",
+  "tlp": "TLP:AMBER",
+  "fecha_publicacion_utc": "2026-11-25T16:00:00Z",
+  "tecnicas_mencionadas": ["T1566.002", "T1204.002"],
+  "nota": "Documento ficticio. Los valores están neutralizados y pertenecen a dominios e intervalos reservados para documentación.",
+  "indicadores": [
+    {
+      "id": "TEL-IS01",
+      "tipo": "dominio",
+      "valor": "factura-sauce[.]example",
+      "observado_desde_utc": "2026-11-24T06:30:00Z",
+      "observado_hasta_utc": "2026-11-25T12:00:00Z",
+      "contexto": "Dominio del remitente y del enlace de los correos de la campaña"
+    },
+    {
+      "id": "TEL-IS02",
+      "tipo": "url",
+      "valor": "hxxp://203.0.113[.]45/descarga/factura.zip",
+      "observado_desde_utc": "2026-11-24T08:00:00Z",
+      "observado_hasta_utc": "2026-11-25T20:00:00Z",
+      "contexto": "Descarga del archivo comprimido enlazado en los correos"
+    },
+    {
+      "id": "TEL-IS03",
+      "tipo": "sha256",
+      "valor": "6D655E1BE47A1FD1F75B47BAF6C33BD34F06658863A815116183A1782A7DC094",
+      "observado_desde_utc": "2026-11-24T08:00:00Z",
+      "observado_hasta_utc": "2026-11-25T20:00:00Z",
+      "contexto": "Archivo comprimido descargado desde la URL anterior"
+    },
+    {
+      "id": "TEL-IS04",
+      "tipo": "dominio",
+      "valor": "portal-sauce-acceso[.]example",
+      "observado_desde_utc": "2026-04-10T00:00:00Z",
+      "observado_hasta_utc": "2026-05-02T00:00:00Z",
+      "contexto": "Página de acceso falsa de una campaña anterior del mismo sector"
+    },
+    {
+      "id": "TEL-IS05",
+      "tipo": "ip",
+      "valor": "198.51.100[.]10",
+      "observado_desde_utc": "2026-11-24T06:30:00Z",
+      "observado_hasta_utc": "2026-11-25T12:00:00Z",
+      "contexto": "Alojamiento de la página de señuelo; el emisor indica que es un servicio de distribución de contenidos compartido"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+alerta_id,fecha_hora_utc,sistema,tipo_indicador,valor,equipo_id,accion
+TEL-A01,2026-11-25T08:14:00Z,pasarela_correo,dominio,factura-sauce.example,E-12,entregado_con_aviso
+TEL-A02,2026-11-25T09:02:00Z,proxy_web,url,http://203.0.113.45/descarga/factura.zip,E-12,permitido
+TEL-A03,2026-11-25T09:10:00Z,edr,sha256,6d655e1be47a1fd1f75b47baf6c33bd34f06658863a815116183a1782a7dc094,E-12,bloqueado
+TEL-A04,2026-11-25T11:30:00Z,proxy_web,ip,198.51.100.10,E-03,permitido
+TEL-A05,2026-11-25T13:05:00Z,proxy_web,ip,198.51.100.10,E-07,permitido
+TEL-A06,2026-11-26T07:45:00Z,proxy_web,ip,198.51.100.10,E-21,permitido
+TEL-A07,2026-11-25T10:20:00Z,proxy_web,dominio,actualizaciones.proveedor-tecnico.example,E-30,permitido
+TEL-A08,2026-11-26T15:00:00Z,cortafuegos,ip,192.0.2.80,E-12,bloqueado
+TEL-A09,2026-11-26T09:40:00Z,pasarela_correo,dominio,portal-sauce-acceso.example,E-15,bloqueado
+TEL-A10,2026-11-26T10:00:00Z,proxy_web,dominio,intranet.sauce.example,E-08,permitido

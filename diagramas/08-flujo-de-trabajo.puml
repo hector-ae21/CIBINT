@@ -1,0 +1,40 @@
+@startuml
+title Un flujo de trabajo con puntos de revisión
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+start
+:Requerimiento y alcance;
+:Obtención autorizada;
+:Conservación de originales con huellas;
+:Normalización y validación automática;
+if (¿Hay registros descartados?) then (sí)
+  #FFF2E6:Revisión humana del motivo;
+endif
+:Deduplicación y agrupación;
+:Correlación con ventana y contexto;
+#FFF2E6:Revisión humana de cada prioridad;
+if (¿Datos sensibles o\nfuera de alcance?) then (sí)
+  #FFF2E6:Detener y comunicar\npor el canal previsto;
+  stop
+endif
+:Análisis e informe;
+#EEF7E5:Difusión con TLP y retroalimentación;
+stop
+
+@enduml

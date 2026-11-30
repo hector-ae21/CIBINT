@@ -1,0 +1,4 @@
+contexto_id,tipo,valor,categoria,motivo,fecha_revision_utc
+TEL-X01,ip,198.51.100.10,infraestructura_compartida,Nodo de distribucion de contenidos que sirve a miles de webs,2026-11-20T09:00:00Z
+TEL-X02,dominio,actualizaciones.proveedor-tecnico.example,servicio_legitimo,Actualizaciones de un proveedor contratado por Sauce,2026-11-20T09:00:00Z
+TEL-X03,dominio,sauce.example,dominio_propio,Dominio de Sauce y sus subdominios,2026-11-20T09:00:00Z

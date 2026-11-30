@@ -1,0 +1,12 @@
+observacion_id,fecha_hora_utc,sistema,cuenta_o_equipo,descripcion,indicador_relacionado,fuente_id
+MAR-O01,2026-11-18T08:12:00Z,pasarela_correo,varias,14 mensajes con asunto Factura pendiente 1187 desde el remitente de MAR-I10; 13 en cuarentena y 1 entregado a U-07,MAR-I10,MAR-F05
+MAR-O02,2026-11-18T08:31:00Z,proxy,EQ-07,U-07 abre el enlace de MAR-I02 y descarga Factura_1187.zip desde descargas-cdn[.]example,MAR-I02;MAR-I05,MAR-F05
+MAR-O03,2026-11-18T08:33:00Z,EDR,EQ-07,El explorador abre un LNK extraido del comprimido y este lanza powershell.exe con el parametro -enc; alerta de severidad media sin bloqueo,MAR-I07,MAR-F05
+MAR-O04,2026-11-18T08:34:00Z,EDR,EQ-07,Se escribe en AppData un archivo con la huella de MAR-I08 y se inician conexiones HTTPS a 203.0.113[.]61 con el patron de MAR-I11,MAR-I08;MAR-I03;MAR-I11,MAR-F05
+MAR-O05,2026-11-18T08:36:00Z,EDR,EQ-07,El proceso de MAR-O04 lee los archivos de contrasenas guardadas y de cookies del navegador,MAR-I08,MAR-F05
+MAR-O06,2026-11-18T10:05:00Z,identidad,U-07,Acceso al correo web de U-07 desde una direccion de alojamiento no habitual reutilizando una sesion existente; no se solicita MFA,ninguno,MAR-F05
+MAR-O07,2026-11-18T10:09:00Z,buzon,U-07,Se crea una regla que reenvia a una direccion externa los mensajes con factura o transferencia y los mueve a una carpeta poco visible,ninguno,MAR-F05
+MAR-O08,2026-11-19T09:40:00Z,buzon,U-07,Se envia desde la cuenta de U-07 a un cliente un aviso de cambio de cuenta bancaria; el cliente llama para verificarlo y no realiza el pago,ninguno,MAR-F05
+MAR-O09,2026-11-19T12:00:00Z,EDR,37 equipos,La huella de MAR-I09 aparece en 37 equipos de Garza,MAR-I09,MAR-F05
+MAR-O10,2026-11-20T09:00:00Z,proxy,unos 200 equipos,Trafico diario habitual hacia 198.51.100[.]7 por servicios de proveedores,MAR-I04,MAR-F05
+MAR-O11,2026-11-20T10:00:00Z,identidad,todas,Busqueda retrospectiva desde el 1 de noviembre sin solicitudes MFA repetidas ni rechazadas fuera de lo habitual,ninguno,MAR-F05

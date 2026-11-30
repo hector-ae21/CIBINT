@@ -1,0 +1,41 @@
+@startuml
+title De la amenaza a la acción
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+rectangle "Requerimiento\n¿Qué amenaza importa y para qué decisión?" as req #E9F6FB
+rectangle "Fuentes internas y externas\nRegistros, boletines, feeds, informes" as fuentes #BFE3F3
+rectangle "Normalizar y dar contexto\nTipo, función, fechas y fuente" as contexto #E9F6FB
+rectangle "¿Responde a la pregunta?" as decision #FFFFFF
+rectangle "Descartar o conservar\ncomo contexto" as descarte #FFF2E6
+rectangle "Valorar fiabilidad, vigencia\ny relación con la organización" as valorar #FFF2E6
+rectangle "Producto para un destinatario" as producto #EEF7E5
+rectangle "Acción\nBloquear, vigilar, detectar, decidir" as accion #EEF7E5
+rectangle "Retroalimentación\n¿Sirvió? ¿Hubo falsos positivos?" as feedback #E9F6FB
+
+req -down-> fuentes
+fuentes -down-> contexto
+contexto -down-> decision
+decision -right-> descarte : no
+decision -down-> valorar : sí
+valorar -down-> producto
+producto -down-> accion
+accion -down-> feedback
+feedback -left-> req : ajustar requerimiento\ny valorar las fuentes
+
+@enduml

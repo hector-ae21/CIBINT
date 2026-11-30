@@ -1,0 +1,13 @@
+comportamiento_id,descripcion_del_boletin,tecnica_indicada_por_el_boletin,entidades_donde_se_observo,fuente_id
+MAR-B01,Registro de dominios parecidos al de la victima antes de los envios,T1583.001,inferido por fecha de alta,MAR-F01
+MAR-B02,Correo con enlace a una supuesta factura,T1566.002,3 de 3,MAR-F01
+MAR-B03,La victima abre el comprimido y ejecuta el acceso directo,T1204.002,3 de 3,MAR-F01
+MAR-B04,El acceso directo lanza PowerShell con un comando codificado,T1059.001,3 de 3,MAR-F01
+MAR-B05,La carga roba contrasenas guardadas en el navegador,T1555.003,3 de 3,MAR-F01
+MAR-B06,La carga roba cookies de sesion del navegador,T1539,3 de 3,MAR-F01
+MAR-B07,Comunicacion con el servidor de control mediante HTTPS,T1071.001,3 de 3,MAR-F01
+MAR-B08,Uso de las cookies robadas para entrar en el correo web sin MFA,T1539,2 de 3,MAR-F01
+MAR-B09,Reglas de buzon que ocultan respuestas de clientes,T1564.008,2 de 3,MAR-F01
+MAR-B10,Reglas de reenvio a direcciones externas,T1114.003,2 de 3,MAR-F01
+MAR-B11,Peticiones MFA repetidas hasta que la victima acepta,T1621,1 de 3,MAR-F01
+MAR-B12,Instrucciones de pago fraudulentas a clientes,T1657,2 de 3,MAR-F01

@@ -1,0 +1,39 @@
+@startuml
+title Mapear un comportamiento a ATT&CK
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+start
+:Leer el registro o el informe completo;
+:Identificar comportamientos, no valores;
+:Investigar cada comportamiento:\nqué hizo, con qué y para qué;
+:Elegir la táctica según el objetivo\ndel atacante en ese momento;
+:Elegir técnica y subtécnica\nleyendo la descripción oficial;
+if (¿Encaja la descripción y algún\nprocedimiento de ejemplo?) then (no)
+  #FFF2E6:Volver a investigar o dejar\nsin mapear con su motivo;
+  stop
+endif
+:Registrar ID, nombre, evidencia,\nversión de ATT&CK y grado;
+note right
+  Observado, reportado
+  o inferido
+end note
+#EEF7E5:Revisión por otra persona;
+stop
+
+@enduml

@@ -1,0 +1,13 @@
+indicador_id,tipo,valor_neutralizado,contexto_declarado,primera_observacion_utc,ultima_observacion_utc,fuente_id,nota_de_la_fuente
+MAR-I01,dominio,garza-pagos[.]example,Dominio del remitente y de la pagina de descarga,2026-11-17T07:40:00Z,2026-11-20T06:00:00Z,MAR-F01,Registrado el 12 de noviembre de 2026 segun MAR-F07
+MAR-I02,url,hxxps://garza-pagos[.]example/factura/1187,Enlace incluido en el correo,2026-11-17T07:40:00Z,2026-11-19T16:00:00Z,MAR-F01,Redirige a una descarga en un servicio de alojamiento de archivos
+MAR-I03,ip,203.0.113[.]61,Servidor de control de la carga,2026-11-17T08:00:00Z,2026-11-20T05:30:00Z,MAR-F01,Tambien figura en MAR-F02
+MAR-I04,ip,198.51.100[.]7,Direccion de la red de distribucion que sirvio la descarga,2026-11-17T08:00:00Z,2026-11-19T23:00:00Z,MAR-F02,Infraestructura compartida por miles de sitios
+MAR-I05,dominio,descargas-cdn[.]example,Servicio legitimo de alojamiento de archivos utilizado para la descarga,2025-02-01T00:00:00Z,2026-11-19T23:00:00Z,MAR-F02,Servicio utilizado por clientes y proveedores de Garza
+MAR-I06,sha256,b96da4b0c6d290105679279ce4cae55bf6b6296ee72efb1e7268c1e4a752d065,Archivo comprimido Factura_1187.zip,2026-11-17T08:05:00Z,2026-11-19T12:00:00Z,MAR-F01,Cambia en cada envio segun MAR-F01
+MAR-I07,sha256,ff63d5f5f85ebec088f582b5466fdcd8e27665eba98c50367378b6fed2ad9b10,Acceso directo LNK dentro del comprimido,2026-11-17T08:05:00Z,2026-11-19T12:00:00Z,MAR-F01,Lanza PowerShell con un comando codificado
+MAR-I08,sha256,f8a330b7f889d2048fab482c4b1a45271bde7d64556ce10483a07bd7a35a2002,Carga final con funciones de robo de informacion,2026-11-17T08:10:00Z,2026-11-20T05:30:00Z,MAR-F01,Detectada en las tres entidades del boletin
+MAR-I09,sha256,d23e94addf805e4dc79f3f460f16fc1786ea6eef01755613df82dff9e35dcabb,Herramienta de acceso remoto vista en una entidad afectada,2026-11-18T11:00:00Z,2026-11-18T11:00:00Z,MAR-F01,El boletin no indica si estaba aprobada en esa entidad
+MAR-I10,correo,facturacion@garza-pagos[.]example,Remitente de los mensajes,2026-11-17T07:40:00Z,2026-11-19T16:00:00Z,MAR-F01,Dominio de MAR-I01
+MAR-I11,artefacto_red,POST /api/v2/sync con agente de usuario SyncAgent/4.1,Patron de comunicacion de la carga con su servidor,2024-03-02T00:00:00Z,2026-11-20T05:30:00Z,MAR-F01,Patron ya descrito en una campana de 2024 segun MAR-F03
+MAR-I12,ip,192.0.2[.]200,Servidor de una campana anterior,2024-03-02T00:00:00Z,2024-04-15T00:00:00Z,MAR-F02,Entrada historica sin observaciones desde abril de 2024

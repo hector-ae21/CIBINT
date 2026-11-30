@@ -1,0 +1,51 @@
+{
+  "name": "MAR - Campana Lodo segun el boletin MAR-F01",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Capa ficticia de Operacion Marea. Representa las tecnicas que indica el boletin MAR-F01, no las observadas en Garza. La puntuacion es el numero de entidades del boletin donde se describe el comportamiento (1 a 3). Las asignaciones se reproducen tal como las publica el boletin, incluidos sus posibles errores.",
+  "sorting": 3,
+  "layout": {
+    "layout": "side",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "aggregateFunction": "average",
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    { "techniqueID": "T1583.001", "tactic": "resource-development", "score": 1, "comment": "MAR-B01. Inferido por la fecha de alta del dominio; ninguna entidad lo observa directamente.", "showSubtechniques": true },
+    { "techniqueID": "T1566.002", "tactic": "initial-access", "score": 3, "comment": "MAR-B02. Correo con enlace a una supuesta factura.", "showSubtechniques": true },
+    { "techniqueID": "T1204.002", "tactic": "execution", "score": 3, "comment": "MAR-B03. Ejecucion del acceso directo por la victima.", "showSubtechniques": true },
+    { "techniqueID": "T1059.001", "tactic": "execution", "score": 3, "comment": "MAR-B04. PowerShell con comando codificado.", "showSubtechniques": true },
+    { "techniqueID": "T1555.003", "tactic": "credential-access", "score": 3, "comment": "MAR-B05. Contrasenas guardadas en el navegador.", "showSubtechniques": true },
+    { "techniqueID": "T1539", "tactic": "credential-access", "score": 3, "comment": "MAR-B06 y MAR-B08. El boletin asigna aqui tanto el robo como el uso posterior de las cookies." },
+    { "techniqueID": "T1071.001", "tactic": "command-and-control", "score": 3, "comment": "MAR-B07. Comunicacion mediante HTTPS.", "showSubtechniques": true },
+    { "techniqueID": "T1564.008", "tactic": "stealth", "score": 2, "comment": "MAR-B09. Reglas que ocultan mensajes.", "showSubtechniques": true },
+    { "techniqueID": "T1114.003", "tactic": "collection", "score": 2, "comment": "MAR-B10. Reenvio a direcciones externas.", "showSubtechniques": true },
+    { "techniqueID": "T1621", "tactic": "credential-access", "score": 1, "comment": "MAR-B11. Solo en una entidad del boletin." },
+    { "techniqueID": "T1657", "tactic": "impact", "score": 2, "comment": "MAR-B12. Instrucciones de pago fraudulentas." }
+  ],
+  "gradient": {
+    "colors": ["#e8f1fa", "#6aa6d9", "#1f5f99"],
+    "minValue": 1,
+    "maxValue": 3
+  },
+  "legendItems": [
+    { "label": "Descrito en 1 entidad", "color": "#e8f1fa" },
+    { "label": "Descrito en 3 entidades", "color": "#1f5f99" }
+  ],
+  "metadata": [
+    { "name": "Caso", "value": "Operacion Marea, material ficticio" },
+    { "name": "Fuente", "value": "MAR-F01, 20 de noviembre de 2026" }
+  ],
+  "showTacticRowBackground": false,
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false
+}

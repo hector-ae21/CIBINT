@@ -1,0 +1,3 @@
+software_id,nombre_interno,sha256,estado,equipos_con_agente
+MAR-S01,herramienta_de_soporte_remoto_aprobada,d23e94addf805e4dc79f3f460f16fc1786ea6eef01755613df82dff9e35dcabb,aprobada,37
+MAR-S02,cliente_de_correo_corporativo,no_aplica_en_el_caso,aprobada,212

@@ -83,6 +83,10 @@ Conviene quedarse con una idea clave: un indicador sin contexto es peligroso. La
 
 En 2013, David Bianco propuso la **pirámide del dolor** (*Pyramid of Pain*), que ordena los indicadores según lo que le cuesta al atacante cambiarlos cuando los defensores los detectan. Cuanto más arriba, más útil es la detección y más difícil resulta construirla.
 
+![Pirámide del dolor de David Bianco](../../imagenes/06-piramide-del-dolor.jpg)
+
+Fuente: [imagen publicada por AttackIQ](https://www.attackiq.com/wp-content/uploads/2019/06/blog-pyramid-pain-01.jpg) a partir del modelo de David Bianco. Los adjetivos de la derecha, de *Trivial* a *Tough!*, indican lo que le cuesta al atacante sustituir cada tipo de indicador cuando lo detectas. La tabla siguiente los traduce con ejemplos.
+
 | Nivel de la pirámide, de abajo arriba | Ejemplo | Coste para el atacante si se detecta |
 |---|---|---|
 | Huellas de archivos | SHA-256 de un adjunto | Trivial: basta con modificar un byte del archivo |

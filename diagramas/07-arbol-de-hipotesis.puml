@@ -1,0 +1,38 @@
+@startuml
+title Árbol de hipótesis de Operación Atalaya
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+rectangle "¿Cómo llegaron los documentos a publicarse?" as q #FFFFFF
+rectangle "Acceso reciente a sistemas de Mirto" as a #BFE3F3
+rectangle "Sin acceso reciente a sistemas de Mirto" as b #BFE3F3
+rectangle "Cuenta de un tercero autorizado" as a1 #E9F6FB
+rectangle "Persona interna con acceso legítimo" as a2 #E9F6FB
+rectangle "Copias en sistemas de un tercero" as b1 #E9F6FB
+rectangle "Filtración antigua reutilizada" as b2 #E9F6FB
+rectangle "Documentos ya públicos\npresentados como robados" as b3 #E9F6FB
+
+q -down-> a
+q -down-> b
+a -down-> a1
+a -down-> a2
+b -down-> b1
+b -down-> b2
+b -down-> b3
+
+@enduml

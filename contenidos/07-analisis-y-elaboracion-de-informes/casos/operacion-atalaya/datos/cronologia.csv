@@ -1,0 +1,20 @@
+evento_id,fecha_hora_utc,precision,evento,fuente_id
+ATA-C01,2024-03-22T00:00:00Z,dia,Ultima version de los planos de la fase 1,ATA-F04
+ATA-C02,2024-05-20T09:00:00Z,minuto,Comunicado de la brecha de Obras Lera,ATA-F08
+ATA-C03,2025-02-03T00:00:00Z,dia,La extranet empieza a marcar cada descarga con cuenta y fecha,ATA-F04
+ATA-C04,2025-09-02T12:00:00Z,dia,Nota de un investigador sobre el nombre Cobalto,ATA-F09
+ATA-C05,2026-09-15T08:00:00Z,minuto,Publicacion de los pliegos de la fase 2,ATA-F10
+ATA-C06,2026-10-30T16:00:00Z,minuto,Baja de J-17 y deshabilitacion de su cuenta,ATA-F07
+ATA-C07,2026-11-03T09:12:00Z,minuto,Descargas habituales de prov-nexo-02 desde el rango de Nexo,ATA-F05
+ATA-C08,2026-11-06T11:00:00Z,minuto,Version de los informes tecnicos ATA-D10 a ATA-D12,ATA-F04
+ATA-C09,2026-11-10T00:00:00Z,dia,Phishing contra personal de Nexo segun el proveedor,ATA-F06
+ATA-C10,2026-11-14T02:10:00Z,minuto,Comienzan 14 descargas de prov-nexo-02 desde 203.0.113.45,ATA-F05
+ATA-C11,2026-11-14T02:31:00Z,minuto,Termina la serie de descargas,ATA-F05
+ATA-C12,2026-11-19T08:40:00Z,minuto,Publicacion en el foro segun el proveedor CTI,ATA-F02
+ATA-C13,2026-11-19T09:30:00Z,minuto,Informe del proveedor CTI,ATA-F02
+ATA-C14,2026-11-19T10:05:00Z,minuto,Noticia en un medio digital,ATA-F03
+ATA-C15,2026-11-19T13:00:00Z,minuto,Encargo del comite de direccion,ATA-F01
+ATA-C16,2026-11-19T15:00:00Z,minuto,Analisis interno de los documentos,ATA-F04
+ATA-C17,2026-11-20T08:00:00Z,minuto,Exportacion del registro de descargas,ATA-F05
+ATA-C18,2026-11-20T09:00:00Z,minuto,Respuesta de Nexo,ATA-F06
+ATA-C19,2026-11-20T10:30:00Z,minuto,Informe de identidades,ATA-F07

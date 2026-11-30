@@ -1,0 +1,19 @@
+evidencia_id,descripcion,fuente_id,fecha_referencia_utc,tipo,depende_de
+ATA-E01,El emisor Cobalto reivindica una intrusion en Mirto y publica 12 documentos,ATA-F02,2026-11-19T08:40:00Z,afirmacion_atribuida,ninguna
+ATA-E02,Un medio reproduce la reivindicacion y la cifra de 40 GB,ATA-F03,2026-11-19T10:05:00Z,afirmacion_atribuida,ATA-F02
+ATA-E03,El medio menciona sin citar fuente a un antiguo empleado como posible origen,ATA-F03,2026-11-19T10:05:00Z,afirmacion_atribuida,no_consta
+ATA-E04,Los 12 documentos coinciden en codigo y version con documentos de la extranet del proyecto Ribera,ATA-F04,2026-11-19T15:00:00Z,dato_interno,ATA-F02
+ATA-E05,Las capturas de los 12 documentos muestran la marca de agua prov-nexo-02 2026-11-14,ATA-F04,2026-11-19T15:00:00Z,dato_interno,ATA-F02
+ATA-E06,Desde el 3 de febrero de 2025 la extranet anade a cada descarga una marca con la cuenta y la fecha,ATA-F04,2025-02-03T00:00:00Z,dato_interno,ninguna
+ATA-E07,La cuenta prov-nexo-02 descargo 14 documentos el 14 de noviembre entre las 02:10 y las 02:31 UTC desde 203.0.113.45,ATA-F05,2026-11-14T02:10:00Z,dato_interno,ninguna
+ATA-E08,Las demas descargas de cuentas de Nexo proceden de 198.51.100.0/24 en horario laboral,ATA-F05,2026-11-03T09:12:00Z,dato_interno,ninguna
+ATA-E09,Nexo afirma que nadie de su personal trabajo esa noche y que la cuenta no tenia MFA,ATA-F06,2026-11-20T09:00:00Z,afirmacion_atribuida,ninguna
+ATA-E10,Nexo refiere una campana de phishing contra su personal el 10 de noviembre,ATA-F06,2026-11-10T00:00:00Z,afirmacion_atribuida,ninguna
+ATA-E11,Tres documentos publicados tienen version del 6 de noviembre de 2026,ATA-F04,2026-11-06T11:00:00Z,dato_interno,ninguna
+ATA-E12,Cinco planos de la fase 1 publicados figuran en la brecha de Obras Lera de 2024,ATA-F08,2024-05-20T09:00:00Z,documento_publico,ninguna
+ATA-E13,Cuatro pliegos publicados estaban disponibles sin marca de agua en la plataforma de contratacion,ATA-F10,2026-09-15T08:00:00Z,documento_publico,ninguna
+ATA-E14,La cuenta de la persona J-17 se deshabilito el 30 de octubre tras una baja conflictiva,ATA-F07,2026-10-30T16:00:00Z,dato_interno,ninguna
+ATA-E15,Ninguna cuenta interna de Mirto descargo en noviembre los documentos publicados,ATA-F07,2026-11-20T10:30:00Z,dato_interno,ninguna
+ATA-E16,La carpeta del proyecto Ribera en la extranet ocupa unos 1200 MB frente a los 40 GB anunciados,ATA-F04,2026-11-19T15:00:00Z,dato_interno,ninguna
+ATA-E17,Una nota de 2025 afirma que el nombre Cobalto presento como nuevos datos reciclados de otras brechas,ATA-F09,2025-09-02T12:00:00Z,afirmacion_atribuida,ninguna
+ATA-E18,Nexo no ha aclarado si 203.0.113.45 corresponde a algun servicio suyo,ATA-F06,2026-11-20T09:00:00Z,informacion_pendiente,ninguna

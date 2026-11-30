@@ -1,0 +1,15 @@
+doc_id,tipo,version_fecha,en_publicacion,publico_en_contratacion,presente_en_lera_2024,marca_agua_en_captura
+ATA-D01,pliego_fase2,2026-09-10,si,si,no,prov-nexo-02 2026-11-14
+ATA-D02,pliego_fase2,2026-09-10,si,si,no,prov-nexo-02 2026-11-14
+ATA-D03,pliego_fase2,2026-09-10,si,si,no,prov-nexo-02 2026-11-14
+ATA-D04,pliego_fase2,2026-09-10,si,si,no,prov-nexo-02 2026-11-14
+ATA-D05,plano_fase1,2024-03-04,si,no,si,prov-nexo-02 2026-11-14
+ATA-D06,plano_fase1,2024-03-08,si,no,si,prov-nexo-02 2026-11-14
+ATA-D07,plano_fase1,2024-03-12,si,no,si,prov-nexo-02 2026-11-14
+ATA-D08,plano_fase1,2024-03-18,si,no,si,prov-nexo-02 2026-11-14
+ATA-D09,plano_fase1,2024-03-22,si,no,si,prov-nexo-02 2026-11-14
+ATA-D10,informe_tecnico_fase2,2026-11-06,si,no,no,prov-nexo-02 2026-11-14
+ATA-D11,informe_tecnico_fase2,2026-11-06,si,no,no,prov-nexo-02 2026-11-14
+ATA-D12,informe_tecnico_fase2,2026-11-06,si,no,no,prov-nexo-02 2026-11-14
+ATA-D13,presupuesto_fase2,2026-11-02,no,no,no,no_consta
+ATA-D14,acta_de_obra_fase2,2026-11-09,no,no,no,no_consta

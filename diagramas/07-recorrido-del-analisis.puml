@@ -1,0 +1,37 @@
+@startuml
+title Recorrido del análisis estructurado
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+rectangle "Pregunta del encargo" as q #E9F6FB
+rectangle "Cronología con fuentes" as crono #BFE3F3
+rectangle "Hipótesis alternativas" as hip #E9F6FB
+rectangle "Matriz ACH" as ach #FFF2E6
+rectangle "Supuestos clave y sensibilidad" as sup #FFF2E6
+rectangle "Valoración con probabilidad y confianza" as val #EEF7E5
+rectangle "Indicadores de cambio" as ind #EEF7E5
+
+q -down-> crono
+crono -down-> hip
+hip -down-> ach
+ach -down-> sup
+sup -down-> val
+val -down-> ind
+ind -left-> ach : nuevos datos
+
+@enduml

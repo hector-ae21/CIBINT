@@ -12,10 +12,11 @@ Esta página contiene la explicación principal. Los cinco ejercicios de **Opera
 4. [Sesgos cognitivos y contramedidas](#sesgos-cognitivos-y-contramedidas)
 5. [Probabilidad y confianza](#probabilidad-y-confianza)
 6. [Estructura de un informe de inteligencia](#estructura-de-un-informe-de-inteligencia)
-7. [Comunicación a públicos técnico y ejecutivo](#comunicación-a-públicos-técnico-y-ejecutivo)
-8. [Casos de referencia y criterio del analista](#casos-de-referencia-y-criterio-del-analista)
-9. [Una vista completa](#una-vista-completa)
-10. [Continuación](#continuación)
+7. [Qué incluyen los informes profesionales](#qué-incluyen-los-informes-profesionales)
+8. [Comunicación a públicos técnico y ejecutivo](#comunicación-a-públicos-técnico-y-ejecutivo)
+9. [Casos de referencia y criterio del analista](#casos-de-referencia-y-criterio-del-analista)
+10. [Una vista completa](#una-vista-completa)
+11. [Continuación](#continuación)
 
 ## Objeto de estudio y alcance
 
@@ -273,6 +274,113 @@ Antes de difundir, otra persona debería leer el informe con una pregunta: **¿s
 
 Trabajar el informe en Markdown con control de versiones facilita esta revisión: los comentarios quedan asociados a líneas concretas y los cambios se pueden comparar. El [catálogo de herramientas](herramientas.md#markdown-y-control-de-versiones-escribir-y-revisar-el-informe) explica el procedimiento.
 
+## Qué incluyen los informes profesionales
+
+### Una muestra medida
+
+La plantilla de la asignatura dice qué **debería** tener un informe. Para saber qué **tienen** los informes que publican los equipos profesionales, se analizó una muestra de **37 informes públicos** sobre amenazas concretas, publicados entre el 13 de julio y el 8 de diciembre de 2026 por ocho productores: dos organismos públicos (los avisos conjuntos de CISA y los informes de CERT-FR) y seis proveedores (Microsoft, Google Threat Intelligence Group / Mandiant, Unit 42, Cisco Talos, ESET y Kaspersky). En cada informe se anotó si aparecían 17 apartados, con reglas escritas para decidir los casos dudosos.
+
+Los datos, el libro de códigos, los límites y el script que calcula los porcentajes están en la [carpeta de la muestra](../08-herramientas-y-automatizacion/muestra-informes/README.md), dentro del Tema 8, donde se usan como ejemplo de un análisis reproducible. Ten presentes dos límites desde el principio:
+- **La muestra es pequeña.** Con 37 informes, cada porcentaje puede desviarse unos 15 puntos del valor real.
+- **Solo incluye informes gratuitos publicados en la web.** Los informes de pago y los documentos técnicos completos que algunas publicaciones enlazan no se analizaron.
+
+### De más a menos frecuente
+
+| Apartado | Informes que lo incluyen | % | |
+|---|---:|---:|---|
+| Descripción técnica de la cadena o del malware | 37 de 37 | 100 % | `████████████████████` |
+| Fuentes o método del análisis | 33 de 37 | 89 % | `██████████████████··` |
+| Indicadores de compromiso | 31 de 37 | 84 % | `█████████████████···` |
+| Confianza o lenguaje estimativo explícito | 31 de 37 | 84 % | `█████████████████···` |
+| Victimología: sectores, países, tipo de víctima | 30 de 37 | 81 % | `████████████████····` |
+| Contexto o antecedentes | 26 de 37 | 70 % | `██████████████······` |
+| **Atribución a un actor o clúster** | 26 de 37 | 70 % | `██████████████······` |
+| **Perfil del actor** | 25 de 37 | 68 % | `██████████████······` |
+| Limitaciones o lagunas declaradas | 25 de 37 | 68 % | `██████████████······` |
+| Recomendaciones o mitigaciones | 24 de 37 | 65 % | `█████████████·······` |
+| Cronología | 23 de 37 | 62 % | `████████████········` |
+| Resumen ejecutivo o hallazgos clave | 21 de 37 | 57 % | `███████████·········` |
+| **Evidencias que sostienen la atribución** | 20 de 37 | 54 % | `███████████·········` |
+| Técnicas de ATT&CK con identificador | 16 de 37 | 43 % | `█████████···········` |
+| **Atribución a un Estado o país** | 14 de 37 | 38 % | `████████············` |
+| Reglas o consultas de detección | 12 de 37 | 32 % | `██████··············` |
+| Etiqueta de difusión (TLP) | 2 de 37 | 5 % | `█···················` |
+
+Tres lecturas útiles para tu propio trabajo:
+
+- **Lo más frecuente** es contar qué pasó con detalle técnico, decir de dónde sale el análisis y graduar la certeza. Más de ocho de cada diez informes usan fórmulas como «evaluamos con confianza alta» o «probablemente» en lugar de limitarse a afirmar. Es lo que el apartado [Probabilidad y confianza](#probabilidad-y-confianza) te pide hacer.
+- **Las limitaciones aparecen en dos de cada tres informes.** Decir lo que no se sabe es una práctica profesional habitual, no una debilidad del informe.
+- **Lo menos frecuente** tiene explicación. Muchas publicaciones web prescinden de la etiqueta TLP porque son públicas por definición, y las reglas de detección suelen distribuirse aparte, en repositorios o solo para clientes. Los identificadores de ATT&CK aparecen en menos de la mitad: muchos informes describen los comportamientos sin mapearlos, y ese mapeo queda para quien los lee, como harás en el Tema 6 o en la A05.
+
+### Atribución de evidencias y perfil del actor
+
+La atribución es el apartado en el que más se nota la diferencia entre afirmar y argumentar. En la muestra:
+
+| Relación | Informes | % |
+|---|---:|---:|
+| Atribuyen la actividad a un actor o clúster con nombre | 26 de 37 | 70 % |
+| De ellos, **explican las evidencias** en que se basa la atribución | 20 de 26 | 77 % |
+| De ellos, **incluyen un perfil del actor** | 24 de 26 | 92 % |
+| De ellos, la relacionan además con un **Estado** | 14 de 26 | 54 % |
+| De ellos, expresan **confianza** explícita | 23 de 26 | 88 % |
+
+Es decir: **tres de cada diez informes no atribuyen**, y lo dicen abiertamente («Microsoft has not attributed this activity to a named threat actor»; «we lack sufficient information»). Cuando atribuyen, casi siempre acompañan el nombre con un perfil, y tres de cada cuatro explican por qué. De los seis que atribuyen sin explicar el fundamento, tres son avisos de CISA que se apoyan en investigaciones policiales que no publican, y los otros tres son artículos de proveedores que dan por conocida la atribución de actores sobre los que ya habían escrito. En esos casos, la confianza que merece la atribución depende de la autoridad de quien firma, no de lo que puedes comprobar tú: anótalo así al citarla.
+
+Las evidencias que aparecen en la muestra coinciden con las que estudiaste en el [Tema 6](../06-threat-intelligence-y-mitre-attck/README.md#qué-es-atribuir-y-qué-evidencias-se-usan):
+
+| Tipo de evidencia | Cómo se formula en la muestra |
+|---|---|
+| Infraestructura compartida | Reutilización de los mismos proveedores de alojamiento o del mismo servidor de mando y control |
+| Herramientas o código | Uso de un componente «ya atribuido» al grupo o de un cargador documentado antes |
+| TTP | Herramientas y procedimientos que «se alinean» con actividad anterior del grupo |
+| Víctimas y objetivos | Elección de objetivos coherente con las prioridades de inteligencia de un Estado |
+| Idioma, horario y artefactos | Cadenas en un idioma, horario laboral compatible con una zona horaria, envíos de muestras desde un país |
+| Indicios combinados | CERT-FR habla de un *faisceau d'indices*: varias pistas débiles que, juntas, sostienen la atribución |
+
+Fíjate en el último tipo. Los informes mejor argumentados no se apoyan en una sola pista, sino en varias de naturaleza distinta, y separan los niveles: atribuyen al clúster con más confianza que al Estado. Un ejemplo de la muestra, de Cisco Talos: «Talos assesses with medium confidence», con las pruebas enumeradas a continuación (acceso a infraestructura, artefactos lingüísticos, envíos de muestras y análisis del horario de trabajo).
+
+![Cómo se escribe una atribución](https://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://raw.githubusercontent.com/hector-ae21/CIBINT/main/diagramas/07-argumento-de-atribucion.puml)
+
+Para escribir la atribución en tu informe, sigue el mismo orden:
+
+1. **Qué se atribuye**: la actividad concreta, no el caso entero.
+2. **A quién y en qué nivel**: clúster, grupo conocido u organización, y si procede, Estado. Usa el nombre de tu fuente y menciona sus equivalencias.
+3. **Con qué evidencias**: al menos dos de tipos distintos, con su referencia.
+4. **Con qué confianza**: separada para cada nivel.
+5. **Qué la debilitaría**: la evidencia que, si apareciera, te haría cambiar de opinión, y si cabe una falsa bandera.
+
+Y si no atribuyes, dilo como lo hacen los profesionales: qué se sabe del actor, por qué no basta para atribuir y qué dato lo permitiría.
+
+El **perfil del actor** aparece en el 68 % de los informes, y en casi todos los que atribuyen. Los datos que más se repiten son la motivación (espionaje o beneficio económico), el periodo de actividad («activo desde al menos 2023»), los alias de otros proveedores, el patrón de víctimas y la forma de organizarse, por ejemplo un ransomware como servicio con afiliados. Es la [ficha del actor del Tema 6](../06-threat-intelligence-y-mitre-attck/README.md#la-ficha-de-un-actor) resumida en un párrafo.
+
+### Organismos públicos y proveedores
+
+Los dos tipos de productor escriben para lectores distintos, y se nota:
+
+| Apartado | Organismos públicos (7) | Proveedores (30) |
+|---|---:|---:|
+| Indicadores de compromiso | 43 % | 93 % |
+| Reglas o consultas de detección | 0 % | 40 % |
+| Limitaciones declaradas | 29 % | 77 % |
+| Victimología | 100 % | 77 % |
+| Atribución a un Estado | 57 % | 33 % |
+| Etiqueta de difusión | 29 % | 0 % |
+
+Los proveedores escriben para equipos técnicos que van a buscar la amenaza en sus sistemas: aportan indicadores, reglas y lo que no han podido ver. Los organismos públicos escriben para que las organizaciones actúen y para fijar una posición: describen a quién se ataca, recomiendan medidas y atribuyen a Estados con el respaldo de investigaciones que no publican. Con solo siete informes públicos, toma estas diferencias como pista, no como regla.
+
+### Qué llevarte a tu informe
+
+| Práctica profesional | Frecuencia en la muestra | En tu informe |
+|---|---:|---|
+| Graduar la certeza | 84 % | Obligatorio: probabilidad y confianza en cada valoración (apartado 9) |
+| Decir de dónde sale el análisis | 89 % | Obligatorio: fuentes y método (apartado 5) |
+| Declarar las limitaciones | 68 % | Obligatorio: lo que no sabes condiciona lo que concluyes |
+| Explicar la base de una atribución | 77 % de los que atribuyen | Obligatorio si atribuyes; si no, explica por qué no |
+| Resumen al principio | 57 % | Obligatorio en la asignatura: el lector decide en el primer párrafo |
+| Etiqueta de difusión | 5 % | Obligatoria en la asignatura, aunque la mayoría de publicaciones web la omitan |
+
+Que un apartado sea poco frecuente en la web no significa que sobre. Una publicación abierta no tiene un destinatario concreto ni condiciones de difusión que fijar; tu informe sí, y por eso el resumen ejecutivo y la etiqueta son obligatorios en él.
+
 ## Comunicación a públicos técnico y ejecutivo
 
 ### Mismos hechos, distinta selección
@@ -330,6 +438,7 @@ El [contraste documental de casos reales](casos/casos-reales.md) propone pregunt
 | Matriz ACH | Hipótesis, evidencias con fuente y credibilidad, marcas C/I/N y evidencia diagnóstica señalada |
 | Supuestos clave | Supuesto, motivo, condición en que sería falso, efecto y responsable de comprobarlo |
 | Valoraciones | Afirmación, probabilidad, confianza, motivo y limitación |
+| Atribución, si procede | Qué se atribuye, a quién y en qué nivel, evidencias de al menos dos tipos, confianza por nivel y qué la debilitaría |
 | Informe | Resumen ejecutivo con BLUF, análisis trazable, recomendaciones con responsable y etiqueta de difusión |
 | Indicadores de cambio | Observaciones concretas que obligarían a revisar |
 

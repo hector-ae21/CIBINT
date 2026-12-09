@@ -16,8 +16,9 @@ Esta página contiene la explicación principal. Los cinco ejercicios de **Opera
 8. [Formatos de intercambio: CSV, JSON, STIX y MISP](#formatos-de-intercambio-csv-json-stix-y-misp)
 9. [IA generativa dentro del flujo](#ia-generativa-dentro-del-flujo)
 10. [Construcción de un flujo de trabajo propio](#construcción-de-un-flujo-de-trabajo-propio)
-11. [Casos de referencia](#casos-de-referencia)
-12. [Cierre de la asignatura](#cierre-de-la-asignatura)
+11. [Medir una muestra: qué apartados usan los informes profesionales](#medir-una-muestra-qué-apartados-usan-los-informes-profesionales)
+12. [Casos de referencia](#casos-de-referencia)
+13. [Cierre de la asignatura](#cierre-de-la-asignatura)
 
 ## Objeto de estudio y alcance
 
@@ -285,7 +286,64 @@ Un **flujo de trabajo** describe qué entra, qué se hace, qué sale, quién rev
 
 Para tener un flujo propio no necesitas una plataforma. Una carpeta versionada con git, datos originales separados de los procesados, un script sin dependencias externas y una bitácora es un flujo completo, revisable y fácil de explicar en una defensa.
 
-**Práctica 5:** [Telar · Flujo de trabajo propio](casos/operacion-telar/05-flujo-de-trabajo-propio.md). Al terminar, regresa a [Casos de referencia](#casos-de-referencia).
+**Práctica 5:** [Telar · Flujo de trabajo propio](casos/operacion-telar/05-flujo-de-trabajo-propio.md). Al terminar, regresa a [Medir una muestra: qué apartados usan los informes profesionales](#medir-una-muestra-qué-apartados-usan-los-informes-profesionales).
+
+## Medir una muestra: qué apartados usan los informes profesionales
+
+### Medir en lugar de suponer
+
+«Los informes profesionales siempre incluyen indicadores.» «Casi ninguno atribuye.» Son afirmaciones que se oyen a menudo y que nadie suele comprobar. Comprobarlas es un buen ejemplo de todo lo visto en este tema: una pregunta concreta, una regla escrita para obtener los datos, un formato normalizado, un script que cuenta sin equivocarse y un registro que permite a otra persona repetirlo.
+
+En el [Tema 7](../07-analisis-y-elaboracion-de-informes/README.md#qué-incluyen-los-informes-profesionales) se presentan los resultados de una muestra de **37 informes públicos** sobre amenazas concretas, publicados entre julio y diciembre de 2026 por ocho productores. Aquí verás cómo está construida y cómo se calculan sus porcentajes. Todo está en la carpeta [muestra-informes](muestra-informes/README.md).
+
+### Cómo está construida
+
+| Pieza | En la muestra | Principio del tema |
+|---|---|---|
+| Pregunta | ¿Con qué frecuencia aparece cada apartado en un informe profesional publicado? | Herramientas elegidas por la pregunta |
+| Regla de selección | Los informes más recientes de cada productor que traten de una amenaza concreta, con las exclusiones anotadas | Decisiones explícitas y revisables |
+| Libro de códigos | 17 apartados, cada uno con la regla para codificar `1` o `0` y los casos dudosos resueltos por escrito | Normalizar: escribir lo mismo de la misma manera |
+| Datos | Un CSV con una fila por informe, enlace, fecha y una nota que justifica la atribución | Formato abierto, legible por personas y programas |
+| Script | `estadisticas.mjs`, sin dependencias: comprueba el CSV y calcula porcentajes e intervalos | Automatizar lo repetitivo, con regla explícita |
+| Límites | Tamaño, productores, periodo, formato y lectura de una sola persona, documentados | Reproducibilidad y registro |
+
+El reparto del trabajo es el mismo que en Operación Telar. **Codificar es trabajo humano**: leer cada informe y decidir si tiene, por ejemplo, evidencias de atribución exige criterio, y por eso cada `1` de los apartados de atribución tiene una justificación escrita. **Contar es trabajo del programa**: con 37 filas y 17 columnas, un recuento a mano acaba teniendo errores que nadie ve.
+
+### Qué comprueba el script antes de contar
+
+Antes de calcular nada, `estadisticas.mjs` se detiene si encuentra un error:
+
+- identificadores repetidos;
+- fechas que no siguen el formato `AAAA-MM-DD`;
+- enlaces que no empiezan por `http`;
+- códigos distintos de `0` o `1`;
+- un informe que dice explicar las evidencias de su atribución (`S12 = 1`) sin atribuir a nadie (`S10 = 0`).
+
+La última comprobación es una **regla de coherencia entre columnas**: no detecta erratas, sino contradicciones lógicas. Es el tipo de control que un script hace mejor que una persona.
+
+```bash
+cd contenidos/08-herramientas-y-automatizacion/muestra-informes
+node estadisticas.mjs --verificar
+node estadisticas.mjs
+node estadisticas.mjs --atribucion
+```
+
+### Leer un porcentaje con su margen
+
+El script acompaña cada porcentaje de un **intervalo de confianza del 95 %**, calculado con el método de Wilson. Con 37 informes, un 70 % puede corresponder a un valor real entre el 54 % y el 83 %. Al comparar organismos públicos (7 informes) con proveedores (30), los márgenes son aún mayores: una diferencia de 20 puntos puede deberse a un solo informe.
+
+Este intervalo no es lo mismo que la confianza de una valoración de inteligencia del Tema 7, aunque se llamen igual. Aquí mide la precisión de un recuento; allí, la solidez de la evidencia que sostiene un juicio. Las dos ideas comparten algo: un número sin su margen promete más de lo que sabe.
+
+### Ampliar la muestra
+
+La forma más útil de practicar es añadir informes con las mismas reglas:
+
+1. Elige un productor que no esté en la muestra, por ejemplo el CCN-CERT, Recorded Future o Sekoia.
+2. Aplica la regla de selección y codifica sus cinco informes más recientes con el libro de códigos.
+3. Añade las filas al CSV y ejecuta `--verificar`.
+4. Compara los porcentajes antes y después. Si un apartado cambia mucho con cinco informes nuevos, la muestra original no bastaba para medirlo.
+
+Si dos personas codifican los mismos informes sin ver el trabajo de la otra, los desacuerdos señalan las reglas del libro de códigos que necesitan precisión. Es el mismo principio que la revisión por pares del Tema 7, aplicado a los datos.
 
 ## Casos de referencia
 

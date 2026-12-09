@@ -44,4 +44,4 @@ Prepárate para explicar qué cambiaría la conclusión si el feed dejara de dec
 
 Conserva el diagrama, la tabla y la nota en el [registro](registro-practica.md#flujo-de-trabajo-y-nota-final). No se publica ningún dato ajeno al expediente.
 
-**Al terminar:** [continuar el Tema 8: Casos de referencia](../../README.md#casos-de-referencia).
+**Al terminar:** [continuar el Tema 8: Medir una muestra](../../README.md#medir-una-muestra-qué-apartados-usan-los-informes-profesionales).

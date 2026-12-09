@@ -43,6 +43,8 @@ Herramientas y automatización del analista. Estas definiciones explican el voca
 - [IA generativa](#ia-generativa)
 - [Revisión humana](#revisión-humana)
 - [Condición de parada](#condición-de-parada)
+- [Libro de códigos](#libro-de-códigos)
+- [Intervalo de confianza de una proporción](#intervalo-de-confianza-de-una-proporción)
 
 ### Automatización y correlación
 
@@ -191,5 +193,13 @@ Punto del flujo en el que una persona comprueba una salida automática antes de 
 ### Condición de parada
 
 Situación definida de antemano que obliga a detener el flujo y consultar: datos personales imprevistos, una fuente fuera de alcance, errores repetidos o cambios no explicados en las huellas.
+
+### Libro de códigos
+
+Conjunto de reglas escritas que dice cómo clasificar cada caso de una muestra: qué cuenta como presente, qué no y cómo se resuelven los casos dudosos. Permite que otra persona repita la clasificación y compare resultados.
+
+### Intervalo de confianza de una proporción
+
+Rango de valores entre los que probablemente está el porcentaje real cuando se ha medido en una muestra. Cuanto más pequeña es la muestra, más ancho es el intervalo. No confundir con el nivel de confianza de una valoración de inteligencia del Tema 7.
 
 [Volver al tema](README.md) · [Volver al índice de términos](#términos)

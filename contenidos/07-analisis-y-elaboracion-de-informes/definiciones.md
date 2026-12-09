@@ -40,6 +40,9 @@ Análisis y elaboración de informes de inteligencia. Estas definiciones explica
 - [Corte de información](#corte-de-información)
 - [Limitación](#limitación)
 - [Atribución](#atribución)
+- [Nivel de atribución](#nivel-de-atribución)
+- [Clúster de actividad](#clúster-de-actividad)
+- [Perfil del actor](#perfil-del-actor)
 - [TLP](#tlp)
 - [Trazabilidad](#trazabilidad)
 
@@ -183,6 +186,18 @@ Condición que reduce lo que puede afirmarse: faltan datos, una fuente no está 
 ### Atribución
 
 Asignar una actividad, una cuenta o una infraestructura a una persona u organización. Una coincidencia de nombre o de dirección IP no basta para hacerlo.
+
+### Nivel de atribución
+
+Grado de concreción de una atribución: a un clúster de actividad, a un grupo u organización conocidos o a un Estado que la patrocina. Cada nivel exige más evidencia que el anterior y se valora con su propia confianza.
+
+### Clúster de actividad
+
+Conjunto de operaciones que un analista agrupa porque comparten infraestructura, herramientas o forma de actuar, antes de saber si corresponden a un grupo conocido. Los proveedores les dan nombres provisionales, como UNC7017 o CL-STA-1238, que pueden fusionarse más tarde con un grupo con nombre.
+
+### Perfil del actor
+
+Descripción de un actor a partir de información comprobada: motivación, periodo de actividad, alias, víctimas habituales, capacidades y forma de organizarse. El Tema 6 explica su ficha completa.
 
 ### TLP
 

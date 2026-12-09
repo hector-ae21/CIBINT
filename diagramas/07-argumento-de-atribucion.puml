@@ -1,0 +1,35 @@
+@startuml
+title Cómo se escribe una atribución
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam activity {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+  DiamondBackgroundColor #FFFFFF
+  DiamondBorderColor #0085CF
+}
+
+start
+:Delimitar qué se atribuye:\nuna actividad concreta, no el caso entero;
+if (¿Hay al menos dos evidencias\nde tipos distintos?) then (no)
+  #FFF2E6:No atribuir: describir la actividad,\ncitar atribuciones de terceros\ny decir qué dato faltaría;
+  stop
+endif
+:Nombrar al actor con el nombre de la fuente\ny sus equivalencias;
+:Separar niveles:\nclúster → grupo u organización → Estado;
+note right
+  Cada nivel exige
+  más evidencia
+end note
+:Listar las evidencias con su referencia:\ninfraestructura, herramientas, TTP,\nvíctimas, idioma u horario;
+:Dar una confianza para cada nivel;
+:Escribir qué la debilitaría\ny si cabe una falsa bandera;
+#EEF7E5:Añadir el perfil del actor:\nmotivación, periodo, alias, víctimas, organización;
+stop
+
+@enduml

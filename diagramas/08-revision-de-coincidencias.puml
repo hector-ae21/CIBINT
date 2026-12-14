@@ -21,11 +21,11 @@ skinparam activity {
 start
 :Coincidencia automática;
 if (¿El valor está en una\nlista de contexto?) then (sí)
-  #FFF2E6:Revisar contexto\nantes de bloquear;
+  :Revisar contexto\nantes de bloquear; <<#FFF2E6>>
   stop
 endif
 if (¿El indicador es antiguo\npara el corte?) then (sí)
-  #FFF2E6:Revisar vigencia\ncon la fuente;
+  :Revisar vigencia\ncon la fuente; <<#FFF2E6>>
   stop
 endif
 if (¿La alerta está dentro\nde la ventana?) then (no)
@@ -33,7 +33,7 @@ if (¿La alerta está dentro\nde la ventana?) then (no)
   stop
 endif
 :Prioridad de revisión humana;
-#EEF7E5:Contraste con registros originales,\nequipo y responsable;
+:Contraste con registros originales,\nequipo y responsable; <<#EEF7E5>>
 stop
 
 @enduml

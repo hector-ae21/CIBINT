@@ -218,7 +218,7 @@ Trabajar en Markdown con control de versiones facilita la revisión, como explic
 
 La plantilla dice qué **debería** tener un informe. Para saber qué **tienen** los informes profesionales se analizaron **37 informes públicos** sobre amenazas concretas, publicados entre el 13 de julio y el 8 de diciembre de 2026 por ocho productores: dos organismos públicos (avisos conjuntos de CISA e informes de CERT-FR) y seis proveedores (Microsoft, Google Threat Intelligence Group / Mandiant, Unit 42, Cisco Talos, ESET y Kaspersky). En cada uno se anotó si aparecían 17 apartados, con reglas escritas para los casos dudosos. Los datos y el método están en la [carpeta de la muestra](../08-herramientas-y-automatizacion/muestra-informes/README.md) del Tema 8.
 
-Dos límites: con 37 informes, cada porcentaje puede desviarse **unos 15 puntos** del valor real, y solo se analizaron informes gratuitos publicados en la web.
+Los datos se recogieron de las páginas web públicas de cada productor: sus blogs de investigación, en el caso de los proveedores, y los avisos y boletines publicados, en el de los organismos. De cada uno se tomaron los informes más recientes que trataran una amenaza concreta, y cada informe se leyó completo para anotar qué apartados incluía.
 
 ### De más a menos frecuente
 
@@ -245,6 +245,24 @@ Dos límites: con 37 informes, cada porcentaje puede desviarse **unos 15 puntos*
 - **Lo más frecuente** es contar qué pasó con detalle técnico, decir de dónde sale el análisis y graduar la certeza: más de ocho de cada diez informes usan fórmulas como «evaluamos con confianza alta» o «probablemente».
 - **Las limitaciones aparecen en dos de cada tres.** Decir lo que no se sabe es práctica profesional, no una debilidad.
 - **Lo menos frecuente tiene explicación.** Las publicaciones web son públicas por definición y prescinden del TLP; las reglas de detección suelen distribuirse aparte; y muchos informes describen comportamientos sin mapearlos a ATT&CK, un trabajo que queda para quien los lee.
+
+### Lo que dice un estudio publicado
+
+Un equipo de investigadores de universidades de Corea del Sur y Estados Unidos analizó **1.509 informes técnicos sobre grupos APT** publicados por proveedores entre 2014 y 2023, en el estudio *A Decade-long Landscape of Advanced Persistent Threats* (Yuldoshkhujaev, Jeon, Kim, Nikiforakis y Koo), presentado en la conferencia ACM CCS en octubre de 2025 y enlazado en [recursos](recursos.md#estudios-sobre-informes-de-inteligencia). Los informes proceden de tres colecciones públicas que los reúnen. Los identificadores (CVE, técnicas de ATT&CK y reglas YARA) se extrajeron con reglas automáticas; el resto de elementos, con un modelo de lenguaje cuyos resultados se compararon a mano con unos 120 informes.
+
+| Elemento | Informes que lo incluyen | % |
+|---|---:|---:|
+| Malware utilizado | 1.287 de 1.509 | 85,3 % |
+| Sector de las víctimas | 1.228 de 1.509 | 81,4 % |
+| Vector de ataque | 1.186 de 1.509 | 78,6 % |
+| **Actor al que se atribuye la actividad** | 1.089 de 1.509 | 72,2 % |
+| País de las víctimas | 886 de 1.509 | 58,7 % |
+| Vulnerabilidades con identificador CVE | 416 de 1.509 | 27,6 % |
+| Duración del ataque | 235 de 1.509 | 15,6 % |
+| Técnicas de ATT&CK con identificador | 175 de 1.509 | 11,6 % |
+| Reglas YARA | 131 de 1.509 | 8,7 % |
+
+Las dos fuentes coinciden en lo esencial: unos **siete de cada diez informes atribuyen** la actividad a un actor (72 % en el estudio, 70 % en nuestra muestra) y unos ocho de cada diez describen a quién se ataca. La diferencia más llamativa está en ATT&CK: el 11,6 % de los informes de 2014 a 2023 frente al 43 % de los de 2026. Es razonable pensar que el mapeo se ha generalizado en los últimos años, pero las dos muestras no se construyeron igual (el estudio solo incluye informes sobre APT y usa otro método de lectura), así que la comparación sirve como indicio.
 
 ### Atribución de evidencias y perfil del actor
 

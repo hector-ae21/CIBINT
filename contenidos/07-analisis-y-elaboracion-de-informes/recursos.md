@@ -33,6 +33,13 @@ El sitio de ODNI puede rechazar descargas automatizadas; desde un navegador el d
 
 Los ejercicios están en [Casos reales](casos/casos-reales.md). Estas lecturas no son evidencia de la entidad ficticia de [Operación Atalaya](casos/operacion-atalaya/README.md).
 
+## Estudios sobre informes de inteligencia
+
+| Fuente primaria | Lectura | Aplicación |
+|---|---|---|
+| Shakhzod Yuldoshkhujaev, Mijin Jeon, Doowon Kim, Nick Nikiforakis y Hyungjoon Koo, [A Decade-long Landscape of Advanced Persistent Threats: Longitudinal Analysis and Global Trends](https://arxiv.org/abs/2509.07457), ACM CCS 2025 (versión de arXiv revisada el 6 de enero de 2026), consultado el 14 de diciembre de 2026 | Recogida de los informes, método de extracción y tabla 6, con los elementos que contiene cada informe | Frecuencia de la atribución, la victimología y los identificadores en 1.509 informes sobre APT |
+| [Muestra de informes de la asignatura](../08-herramientas-y-automatizacion/muestra-informes/README.md), 37 informes publicados entre julio y diciembre de 2026 | Libro de códigos y datos | Frecuencia de los apartados, la confianza y las evidencias de atribución |
+
 ## Escritura, revisión y diagramas
 
 | Recurso | Lectura | Aplicación |
